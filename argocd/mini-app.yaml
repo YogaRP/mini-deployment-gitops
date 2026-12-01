@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/YogaRP/mini-deployment.git
+    repoURL: https://github.com/YogaRP/mini-deployment-gitops.git
     targetRevision: main
     path: helm/mini
     helm:
