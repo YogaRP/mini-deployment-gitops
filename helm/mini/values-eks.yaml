@@ -9,7 +9,7 @@ services:
     port: 3001
     replicas: 2
   orders:
-    tag: "f0bd407"
+    tag: "0.3.0"
     port: 3002
     replicas: 2
 web:
